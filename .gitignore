@@ -1,0 +1,7 @@
+# Exclude audio files to avoid uploading copyrighted media
+music/*.mp3
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
